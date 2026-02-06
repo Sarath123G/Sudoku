@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Sudoku Game</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="container">
+    <h1>🧩 Sudoku Game</h1>
+
+    <p id="timer">Time: 0s</p>
+
+    <!-- Error message container -->
+    <div id="error-msg" class="error-msg"></div>
+
+    <table id="sudoku"></table>
+
+    <div class="buttons">
+        <button onclick="checkSolution()">Check Solution</button>
+        <button onclick="newGame()">New Game</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+<script>
+    // Start new game when page loads
+    window.onload = function () {
+        newGame();
+    };
+</script>
+
+</body>
+</html>
